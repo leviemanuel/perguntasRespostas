@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fim de jogo — Torta na Cara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="final-page">
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Voltar para o início"><span class="brand-mark" aria-hidden="true">🥧</span><span>torta na cara<span class="brand-dot">!</span></span></a>
+        <div class="game-status"><span class="status-dot"></span><span>Jogo encerrado</span></div>
+      </header>
+
+      <section class="final-content" aria-live="polite">
+        <div class="final-intro">
+          <div class="pie-badge" aria-hidden="true"><span class="pie-emoji">🏆</span><span>FIM DE<br />JOGO</span></div>
+          <div class="eyebrow"><span>Placar final</span></div>
+          <h1 id="finalTitle">Fim de jogo!</h1>
+          <p id="finalMessage">A torcida já sabe quem levou a melhor.</p>
+        </div>
+
+        <section class="final-scoreboard" aria-label="Placar final dos times">
+          <article class="final-team" id="finalTeamA"><div class="final-team-top"><span id="finalNameA">Time A</span><span class="winner-badge">Vencedor</span></div><strong id="finalScoreA">0</strong><small>pontos</small></article>
+          <div class="final-versus">vs</div>
+          <article class="final-team" id="finalTeamB"><div class="final-team-top"><span id="finalNameB">Time B</span><span class="winner-badge">Vencedor</span></div><strong id="finalScoreB">0</strong><small>pontos</small></article>
+        </section>
+
+        <button class="restart-button" id="restartButton" type="button">Recomeçar jogo <span aria-hidden="true">↗</span></button>
+      </section>
+    </main>
+    <script src="final.js"></script>
+  </body>
+</html>

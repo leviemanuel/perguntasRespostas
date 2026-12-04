@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Painel minimalista para conduzir um jogo de perguntas entre dois times." />
+    <title>Torta na Cara — Perguntas & Respostas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Placar, início">
+          <span class="brand-mark" aria-hidden="true">🥧</span>
+          <span>torta na cara<span class="brand-dot">!</span></span>
+        </a>
+        <div class="game-status"><span class="status-dot"></span><span id="statusLabel">Jogo em andamento</span></div>
+        <button class="reset-button" id="resetButton" type="button">Recomeçar</button>
+      </header>
+
+      <section class="setup-screen" id="setupScreen" aria-labelledby="setupTitle">
+        <div class="setup-intro">
+          <div class="pie-badge" aria-hidden="true"><span class="pie-emoji">🥧</span><span>TORTA<br />NA CARA</span></div>
+          <div class="eyebrow"><span>Antes de começar</span></div>
+          <h1 id="setupTitle">Quem vai encarar a torta?</h1>
+          <p>Escolham os nomes dos times, preparem a torcida e entrem no clima da pergunta e resposta.</p>
+        </div>
+        <form class="setup-form" id="setupForm">
+          <label class="team-field team-field-a" for="teamAInput"><span>Time A</span><input id="teamAInput" maxlength="22" autocomplete="off" placeholder="Nome do primeiro time" required /></label>
+          <label class="team-field team-field-b" for="teamBInput"><span>Time B</span><input id="teamBInput" maxlength="22" autocomplete="off" placeholder="Nome do segundo time" required /></label>
+          <p class="setup-rule"><span class="rule-dot"></span> Cada resposta correta vale 1 ponto.</p>
+          <button class="start-button" type="submit">Preparar jogo <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+
+      <section class="scoreboard compact-scoreboard" aria-label="Placar dos times">
+        <div class="score-pill team-a"><span id="teamANameLabel">Time A</span><strong id="scoreA">0</strong><small>pts</small></div>
+        <div class="versus" aria-hidden="true">vs</div>
+        <div class="score-pill team-b"><span id="teamBNameLabel">Time B</span><strong id="scoreB">0</strong><small>pts</small></div>
+      </section>
+
+      <section class="game-layout">
+        <div class="question-panel">
+          <div class="eyebrow"><span id="questionNumber">Pergunta 01</span><span class="eyebrow-line"></span><span id="questionCategory">História</span></div>
+          <h1 id="questionText">Carregando pergunta...</h1>
+          <div class="answers" id="answers" aria-label="Alternativas"></div>
+          <div class="reveal-area">
+            <button class="reveal-button" id="revealButton" type="button">Confirmar resposta <span aria-hidden="true">↗</span></button>
+            <p class="hint" id="hintText">Escolha uma alternativa e confirme quando estiver pronto.</p>
+          </div>
+        </div>
+
+        <aside class="control-panel" aria-label="Controles da rodada">
+          <div class="panel-heading"><span class="eyebrow">Rodada atual</span><span class="round-badge" id="roundBadge">01 / 01</span></div>
+          <div class="answer-state" id="answerState">
+            <span class="state-icon">?</span>
+            <div><strong>Aguardando resposta</strong><p>Revele a resposta para liberar a pontuação.</p></div>
+          </div>
+          <div class="points-form" id="pointsForm" hidden>
+            <label for="pointsInput">Quantos pontos valeu?</label>
+            <div class="points-input-wrap"><input id="pointsInput" type="number" min="0" step="10" value="100" /><span>pts</span></div>
+            <div class="team-actions"><button type="button" class="team-action action-a" data-team="a">+ Time A</button><button type="button" class="team-action action-b" data-team="b">+ Time B</button></div>
+          </div>
+          <div class="next-wrap"><button class="next-button" id="nextButton" type="button" disabled>Próxima pergunta <span aria-hidden="true">→</span></button></div>
+        </aside>
+      </section>
+
+      <footer class="footer"><span>Uma pergunta de cada vez.</span><span>feito para jogar junto <span class="heart">♥</span></span></footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="question.js"></script>
+  </body>
+</html>

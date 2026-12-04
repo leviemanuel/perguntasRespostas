@@ -1,0 +1,142 @@
+[
+  {
+    "pergunta": "Qual é o maior estado brasileiro em extensão territorial?",
+    "alternativas": ["Pará", "Amazonas", "Mato Grosso", "Bahia"],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Amazonas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual novela de 1993 Antônio Fagundes interpretou José Inocêncio?",
+    "alternativas": ["Terra Nostra", "O Rei do Gado", "Renascer", "Pantanal"],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Renascer_%281993%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual banda ficou conhecida pelo sucesso Pelados em Santos?",
+    "alternativas": ["Skank", "Raimundos", "Jota Quest", "Mamonas Assassinas"],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Mamonas_Assassinas",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube brasileiro conquistou a Libertadores e o Mundial Interclubes em 1981?",
+    "alternativas": ["Flamengo", "São Paulo", "Grêmio", "Santos"],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Clube_de_Regatas_do_Flamengo",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é o nome do processo pelo qual as plantas utilizam a luz para produzir seu alimento?",
+    "alternativas": ["Fermentação", "Evaporação", "Digestão", "Fotossíntese"],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem apresentava o Domingo Legal na época do quadro Táxi do Gugu?",
+    "alternativas": ["Gugu Liberato", "Raul Gil", "Celso Portiolli", "Ratinho"],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Domingo_Legal",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual cantora ficou famosa com o sucesso Festa, lançado em 2001?",
+    "alternativas": ["Daniela Mercury", "Claudia Leitte", "Ivete Sangalo", "Wanessa Camargo"],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Festa_%28%C3%A1lbum%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube venceu o Campeonato Brasileiro de 2002, com Robinho e Diego no elenco?",
+    "alternativas": ["Palmeiras", "Corinthians", "Cruzeiro", "Santos"],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2002_-_S%C3%A9rie_A",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é a moeda oficial do Japão?",
+    "alternativas": ["Iene", "Dólar", "Euro", "Peso"],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Iene",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual novela de 2000 Vera Fischer interpretou a personagem Helena, mãe de Camila?",
+    "alternativas": ["Páginas da Vida", "Por Amor", "Mulheres Apaixonadas", "Laços de Família"],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/La%C3%A7os_de_Fam%C3%ADlia_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual cantor lançou o sucesso Meteoro em 2009?",
+    "alternativas": ["Lucas Lucco", "Luan Santana", "Gusttavo Lima", "Michel Teló"],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Meteoro_%28can%C3%A7%C3%A3o%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube conquistou sua primeira Libertadores em 2012, de forma invicta?",
+    "alternativas": ["Fluminense", "Corinthians", "Vasco", "Atlético Mineiro"],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_2012",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Quantos minutos existem em duas horas e meia?",
+    "alternativas": ["180", "130", "150", "120"],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Hora",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual apresentador ficou conhecido pelo quadro Banquinho, em que os participantes respondem palavras com determinada letra?",
+    "alternativas": ["Raul Gil", "Luciano Huck", "Silvio Santos", "Fausto Silva"],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Programa_Raul_Gil",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual grupo de pagode tinha Alexandre Pires como vocalista nos anos 1990?",
+    "alternativas": ["Katinguelê", "Só Pra Contrariar", "Raça Negra", "Exaltasamba"],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/S%C3%B3_Pra_Contrariar",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube brasileiro conquistou a Libertadores de 2013 com Ronaldinho Gaúcho?",
+    "alternativas": ["Cruzeiro", "Internacional", "Atlético Mineiro", "Grêmio"],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_2013",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é o oceano que banha a costa brasileira?",
+    "alternativas": ["Ártico", "Pacífico", "Atlântico", "Índico"],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Oceano_Atl%C3%A2ntico",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual novela de 1985 aparecia a personagem Viúva Porcina?",
+    "alternativas": ["Tieta", "Roque Santeiro", "Sassaricando", "Rainha da Sucata"],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Roque_Santeiro",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual dupla sertaneja gravou o sucesso É o Amor em 1991?",
+    "alternativas": ["Zezé Di Camargo & Luciano", "Chitãozinho & Xororó", "João Paulo & Daniel", "Leandro & Leonardo"],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/%C3%89_o_Amor",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube conquistou a Libertadores de 1999 sob o comando de Luiz Felipe Scolari?",
+    "alternativas": ["São Paulo", "Cruzeiro", "Vasco", "Palmeiras"],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_1999",
+    "tema": "Futebol"
+  }
+]

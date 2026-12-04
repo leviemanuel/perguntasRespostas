@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resultado — Torta na Cara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="result-page">
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Voltar para o jogo"><span class="brand-mark" aria-hidden="true">🥧</span><span>torta na cara<span class="brand-dot">!</span></span></a>
+        <div class="game-status"><span class="status-dot"></span><span>Resultado da rodada</span></div>
+        <button class="reset-button" id="resetButton" type="button">Recomeçar</button>
+      </header>
+
+      <section class="result-scoreboard" aria-label="Placar dos times">
+        <div class="score-pill team-a"><span id="teamANameLabel">Time A</span><strong id="scoreA">0</strong><small>pts</small></div>
+        <div class="versus" aria-hidden="true">vs</div>
+        <div class="score-pill team-b"><span id="teamBNameLabel">Time B</span><strong id="scoreB">0</strong><small>pts</small></div>
+      </section>
+
+      <section class="result-card" aria-live="polite">
+        <div class="eyebrow"><span id="questionNumber">Pergunta 01</span><span class="eyebrow-line"></span><span id="questionCategory">Resultado</span></div>
+        <div class="result-heading"><div class="result-icon" id="resultIcon">✓</div><div><span class="result-kicker" id="resultKicker">Resposta correta</span><h1 id="resultTitle">Muito bem!</h1></div></div>
+        <p class="result-question" id="questionText"></p>
+        <div class="answer-comparison">
+          <div class="answer-result selected-result"><span class="comparison-label">Sua resposta</span><strong id="selectedAnswer"></strong></div>
+          <div class="comparison-divider" aria-hidden="true">→</div>
+          <div class="answer-result correct-result"><span class="comparison-label">Resposta correta</span><strong id="correctAnswer"></strong></div>
+        </div>
+        <div class="result-actions">
+          <div class="award-block" id="awardBlock"><p>Quem recebe o ponto?</p><div class="team-actions"><button type="button" class="team-action action-a" data-team="a">+1 <span id="teamAActionLabel">Time A</span></button><button type="button" class="team-action action-b" data-team="b">+1 <span id="teamBActionLabel">Time B</span></button></div></div>
+          <p class="result-feedback" id="resultFeedback"></p>
+          <button class="next-button" id="nextButton" type="button"><span id="nextLabel">Próxima pergunta</span><span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <footer class="footer"><span>Uma pergunta de cada vez.</span><span>feito para jogar junto <span class="heart">♥</span></span></footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="resultado.js"></script>
+  </body>
+</html>

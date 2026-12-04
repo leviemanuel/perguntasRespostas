@@ -1,0 +1,142 @@
+[
+  {
+    "pergunta": "Quem descobriu o Brasil?",
+    "tema": "História",
+    "alternativas": ["Cristóvão Colombo", "Pedro Álvares Cabral", "Dom Pedro I", "Vasco da Gama"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual é a capital do Brasil?",
+    "tema": "Geografia",
+    "alternativas": ["Brasília", "São Paulo", "Rio de Janeiro", "Salvador"],
+    "respostaCorreta": 0,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+    "tema": "Ciência",
+    "alternativas": ["Vênus", "Marte", "Júpiter", "Mercúrio"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Quanto é 5 vezes 6?",
+    "tema": "Matemática",
+    "alternativas": ["20", "25", "30", "35"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual é o plural de pão?",
+    "tema": "Língua Portuguesa",
+    "alternativas": ["Pães", "Pãos", "Pões", "Pãezes"],
+    "respostaCorreta": 0,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual é o maior oceano do planeta?",
+    "tema": "Geografia",
+    "alternativas": ["Atlântico", "Índico", "Pacífico", "Ártico"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "A que temperatura a água ferve ao nível do mar?",
+    "tema": "Ciência",
+    "alternativas": ["50 °C", "80 °C", "100 °C", "120 °C"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Quem foi a primeira pessoa a pisar na Lua?",
+    "tema": "História",
+    "alternativas": ["Neil Armstrong", "Yuri Gagarin", "Buzz Aldrin", "Alan Shepard"],
+    "respostaCorreta": 0,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Quem escreveu O Pequeno Príncipe?",
+    "tema": "Literatura",
+    "alternativas": ["Monteiro Lobato", "Antoine de Saint-Exupéry", "Júlio Verne", "Machado de Assis"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual mamífero põe ovos?",
+    "tema": "Natureza",
+    "alternativas": ["Golfinho", "Morcego", "Coala", "Ornitorrinco"],
+    "respostaCorreta": 3,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "O que significa a sigla HTML?",
+    "tema": "Tecnologia",
+    "alternativas": ["HyperText Markup Language", "HighText Machine Language", "Home Tool Markup Link", "Hyper Transfer Main Language"],
+    "respostaCorreta": 0,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Quantos lados tem um triângulo?",
+    "tema": "Matemática",
+    "alternativas": ["2", "3", "4", "5"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Em qual continente fica o Egito?",
+    "tema": "Geografia",
+    "alternativas": ["África", "Ásia", "Europa", "Oceania"],
+    "respostaCorreta": 0,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Em que ano foi proclamada a Independência do Brasil?",
+    "tema": "História",
+    "alternativas": ["1500", "1808", "1889", "1822"],
+    "respostaCorreta": 3,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual gás as plantas absorvem durante a fotossíntese?",
+    "tema": "Ciência",
+    "alternativas": ["Oxigênio", "Gás carbônico", "Hélio", "Hidrogênio"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Quem escreveu Dom Casmurro?",
+    "tema": "Literatura",
+    "alternativas": ["José de Alencar", "Clarice Lispector", "Machado de Assis", "Carlos Drummond de Andrade"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual instrumento musical tem teclas pretas e brancas?",
+    "tema": "Música",
+    "alternativas": ["Violino", "Flauta", "Piano", "Bateria"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual é o resultado de 9 + 7?",
+    "tema": "Matemática",
+    "alternativas": ["14", "15", "16", "17"],
+    "respostaCorreta": 2,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual planeta é famoso por seus anéis?",
+    "tema": "Astronomia",
+    "alternativas": ["Terra", "Saturno", "Netuno", "Urano"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  },
+  {
+    "pergunta": "Qual animal é conhecido como o rei da selva?",
+    "tema": "Natureza",
+    "alternativas": ["Tigre", "Leão", "Elefante", "Onça-pintada"],
+    "respostaCorreta": 1,
+    "fonte": "Banco de perguntas de teste"
+  }
+]

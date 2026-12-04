@@ -1,0 +1,10 @@
+{
+  "name": "placar-perguntas-respostas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel minimalista para um quiz entre dois times",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs"
+  }
+}

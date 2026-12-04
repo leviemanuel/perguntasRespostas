@@ -1,0 +1,3602 @@
+[
+  {
+    "pergunta": "Qual personagem de Dragon Ball é filho mais velho de Goku?",
+    "alternativas": [
+      "Trunks",
+      "Goten",
+      "Gohan",
+      "Vegeta"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Son_Gohan",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual atriz interpretou Maria do Carmo em Rainha da Sucata?",
+    "alternativas": [
+      "Glória Pires",
+      "Regina Duarte",
+      "Susana Vieira",
+      "Marília Pêra"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Rainha_da_Sucata",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual escuderia Ayrton Senna defendia quando conquistou seus três títulos mundiais?",
+    "alternativas": [
+      "Lotus",
+      "Ferrari",
+      "Williams",
+      "McLaren"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ayrton_Senna",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual força se opõe ao movimento relativo de deslizamento entre duas superfícies em contato?",
+    "alternativas": [
+      "Atrito",
+      "Gravidade",
+      "Empuxo",
+      "Tração"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Atrito",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual banda lançou o álbum Cabeça Dinossauro em 1986?",
+    "alternativas": [
+      "Barão Vermelho",
+      "Titãs",
+      "Paralamas do Sucesso",
+      "Capital Inicial"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Cabe%C3%A7a_Dinossauro",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual animal é um mamífero que põe ovos?",
+    "alternativas": [
+      "Morcego",
+      "Capivara",
+      "Lontra",
+      "Ornitorrinco"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ornitorrinco",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube conquistou a Libertadores de 2017?",
+    "alternativas": [
+      "Grêmio",
+      "Santos",
+      "Botafogo",
+      "Palmeiras"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_2017",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual órgão federal realiza o Censo Demográfico brasileiro?",
+    "alternativas": [
+      "INSS",
+      "INPE",
+      "IBGE",
+      "IPEA"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Instituto_Brasileiro_de_Geografia_e_Estat%C3%ADstica",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 1995 ficou marcada pelo mistério de um assassino em série?",
+    "alternativas": [
+      "Torre de Babel",
+      "A Próxima Vítima",
+      "Explode Coração",
+      "O Rei do Gado"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/A_Pr%C3%B3xima_V%C3%ADtima",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual novela de 1992 tinha a cidade fictícia de Resplendor como cenário?",
+    "alternativas": [
+      "Pedra sobre Pedra",
+      "Renascer",
+      "A Indomada",
+      "Fera Ferida"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Pedra_sobre_Pedra",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual atleta brasileira foi campeã mundial do salto com vara em 2011?",
+    "alternativas": [
+      "Fabiana Murer",
+      "Rosângela Santos",
+      "Keila Costa",
+      "Maurren Maggi"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Fabiana_Murer",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual modalidade praticava o campeão olímpico brasileiro Arthur Zanetti?",
+    "alternativas": [
+      "Trampolim acrobático",
+      "Ginástica rítmica",
+      "Saltos ornamentais",
+      "Ginástica artística"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Arthur_Zanetti",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual novela de 2021 tinha a personagem Noca, interpretada por Marieta Severo?",
+    "alternativas": [
+      "Amor de Mãe",
+      "Pantanal",
+      "Um Lugar ao Sol",
+      "Travessia"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Um_Lugar_ao_Sol",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual anime tem Monkey D. Luffy como protagonista?",
+    "alternativas": [
+      "Hunter × Hunter",
+      "Naruto",
+      "Bleach",
+      "One Piece"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/One_Piece",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual clube brasileiro venceu a Libertadores de 1992?",
+    "alternativas": [
+      "São Paulo",
+      "Flamengo",
+      "Grêmio",
+      "Palmeiras"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_1992",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é a unidade de potência no Sistema Internacional?",
+    "alternativas": [
+      "Pascal",
+      "Newton",
+      "Watt",
+      "Joule"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Watt",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual judoca brasileira conquistou ouro nos Jogos de Londres 2012?",
+    "alternativas": [
+      "Sarah Menezes",
+      "Ketleyn Quadros",
+      "Mayra Aguiar",
+      "Rafaela Silva"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Sarah_Menezes",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual artista esculpiu o Davi de mármore exposto na Galeria da Academia de Florença?",
+    "alternativas": [
+      "Bernini",
+      "Donatello",
+      "Michelangelo",
+      "Rafael"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/David_%28Michelangelo%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual banda gravou Meu Erro, lançada em 1984?",
+    "alternativas": [
+      "RPM",
+      "Legião Urbana",
+      "Titãs",
+      "Os Paralamas do Sucesso"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Meu_Erro",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Quem escreveu O Pequeno Príncipe?",
+    "alternativas": [
+      "Jules Verne",
+      "Charles Dickens",
+      "Antoine de Saint-Exupéry",
+      "Victor Hugo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/O_Pequeno_Pr%C3%ADncipe",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube venceu a Copa do Brasil de 2022?",
+    "alternativas": [
+      "Corinthians",
+      "São Paulo",
+      "Palmeiras",
+      "Flamengo"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2022",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Em qual estado ocorreu a Guerra de Canudos?",
+    "alternativas": [
+      "Ceará",
+      "Pernambuco",
+      "Bahia",
+      "Sergipe"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Guerra_de_Canudos",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a capital da Nova Zelândia?",
+    "alternativas": [
+      "Hamilton",
+      "Auckland",
+      "Christchurch",
+      "Wellington"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Wellington",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual boxeador brasileiro conquistou ouro olímpico no Rio em 2016?",
+    "alternativas": [
+      "Robson Conceição",
+      "Acelino Freitas",
+      "Yamaguchi Falcão",
+      "Esquiva Falcão"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Robson_Concei%C3%A7%C3%A3o",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual piloto brasileiro conquistou o tricampeonato de Fórmula 1 em 1987?",
+    "alternativas": [
+      "Nelson Piquet",
+      "Ayrton Senna",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Nelson_Piquet",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual mineral é o mais duro na escala de Mohs?",
+    "alternativas": [
+      "Quartzo",
+      "Topázio",
+      "Diamante",
+      "Coríndon"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Escala_de_Mohs",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual metal é líquido à temperatura ambiente de 25 graus Celsius?",
+    "alternativas": [
+      "Ferro",
+      "Cobre",
+      "Mercúrio",
+      "Alumínio"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Merc%C3%BArio_%28elemento_qu%C3%ADmico%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual ingrediente dá a cor amarela característica ao risoto alla milanese tradicional?",
+    "alternativas": [
+      "Açafrão",
+      "Canela",
+      "Cominho",
+      "Páprica"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Risotto_alla_milanese",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o menor número primo maior que 10?",
+    "alternativas": [
+      "15",
+      "12",
+      "13",
+      "11"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/N%C3%BAmero_primo",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube venceu a Copa do Brasil de 2004?",
+    "alternativas": [
+      "Paulista",
+      "São Caetano",
+      "Flamengo",
+      "Santo André"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2004",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual país iniciou a Revolução Industrial?",
+    "alternativas": [
+      "Reino Unido",
+      "Alemanha",
+      "França",
+      "Estados Unidos"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Industrial",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual região brasileira tem o maior número de estados?",
+    "alternativas": [
+      "Norte",
+      "Sudeste",
+      "Sul",
+      "Nordeste"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Regi%C3%A3o_Nordeste_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quantos metros há em 2,5 quilômetros?",
+    "alternativas": [
+      "2050",
+      "2500",
+      "250",
+      "25000"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Quil%C3%B4metro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual série tem a personagem Eleven, conhecida no Brasil como Onze?",
+    "alternativas": [
+      "Wednesday",
+      "Dark",
+      "Stranger Things",
+      "The Umbrella Academy"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Stranger_Things",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual série animada tem a cidade de Springfield como cenário principal?",
+    "alternativas": [
+      "Os Simpsons",
+      "Futurama",
+      "Family Guy",
+      "South Park"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/The_Simpsons",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual esporte tem uma posição chamada quarterback?",
+    "alternativas": [
+      "Hóquei no gelo",
+      "Beisebol",
+      "Rúgbi",
+      "Futebol americano"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Quarterback",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual é o nome da palavra que imita um som, como tique-taque?",
+    "alternativas": [
+      "Ironia",
+      "Onomatopeia",
+      "Pleonasmo",
+      "Metáfora"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Onomatopeia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual mamífero voador é capaz de voo ativo sustentado?",
+    "alternativas": [
+      "Petauro",
+      "Colugo",
+      "Morcego",
+      "Esquilo-voador"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Morcego",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual parte do olho controla a quantidade de luz que entra pela pupila?",
+    "alternativas": [
+      "Retina",
+      "Cristalino",
+      "Córnea",
+      "Íris"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/%C3%8Dris_%28anatomia%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube brasileiro venceu a Copa Sul-Americana de 2012?",
+    "alternativas": [
+      "Fluminense",
+      "Internacional",
+      "Santos",
+      "São Paulo"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Sul-Americana_de_2012",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual poeta português escreveu Os Lusíadas?",
+    "alternativas": [
+      "Fernando Pessoa",
+      "Gil Vicente",
+      "Eça de Queirós",
+      "Luís de Camões"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem pintou Guernica?",
+    "alternativas": [
+      "Joan Miró",
+      "Pablo Picasso",
+      "Claude Monet",
+      "Salvador Dalí"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Guernica_%28quadro%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantora lançou o álbum Memórias, Crônicas e Declarações de Amor?",
+    "alternativas": [
+      "Marisa Monte",
+      "Vanessa da Mata",
+      "Ana Carolina",
+      "Adriana Calcanhotto"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Mem%C3%B3rias%2C_Cr%C3%B4nicas_e_Declara%C3%A7%C3%B5es_de_Amor",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual dupla ficou conhecida pela música Pense em Mim?",
+    "alternativas": [
+      "Zezé Di Camargo & Luciano",
+      "Leandro & Leonardo",
+      "Chitãozinho & Xororó",
+      "João Paulo & Daniel"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Pense_em_Mim",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube venceu a Libertadores de 1997?",
+    "alternativas": [
+      "Cruzeiro",
+      "Grêmio",
+      "Vasco da Gama",
+      "Palmeiras"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_1997",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual ingrediente é a base do homus tradicional?",
+    "alternativas": [
+      "Grão-de-bico",
+      "Feijão-preto",
+      "Ervilha",
+      "Lentilha"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Homus",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em que ano caiu o Muro de Berlim?",
+    "alternativas": [
+      "1991",
+      "1989",
+      "1979",
+      "1999"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Muro_de_Berlim",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual modalidade utiliza o termo home run?",
+    "alternativas": [
+      "Golfe",
+      "Críquete",
+      "Hóquei",
+      "Beisebol"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Home_run",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual filme de animação tem a princesa Fiona?",
+    "alternativas": [
+      "Valente",
+      "A Bela e a Fera",
+      "Enrolados",
+      "Shrek"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Shrek",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é a base da massa do acarajé?",
+    "alternativas": [
+      "Feijão-fradinho",
+      "Farinha de mandioca",
+      "Arroz",
+      "Milho"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Acaraj%C3%A9",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o nome da passagem direta do estado sólido para o gasoso?",
+    "alternativas": [
+      "Sublimação",
+      "Fusão",
+      "Condensação",
+      "Solidificação"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Sublima%C3%A7%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube ganhou a Copa do Brasil de 2019?",
+    "alternativas": [
+      "Cruzeiro",
+      "Grêmio",
+      "Athletico Paranaense",
+      "Internacional"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2019",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual goleiro ficou conhecido pelos gols de falta e pênalti no São Paulo?",
+    "alternativas": [
+      "Marcos",
+      "Fábio",
+      "Dida",
+      "Rogério Ceni"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_Ceni",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é o menor estado brasileiro em área?",
+    "alternativas": [
+      "Sergipe",
+      "Alagoas",
+      "Rio de Janeiro",
+      "Espírito Santo"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Sergipe",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual diretor comandou Jurassic Park de 1993?",
+    "alternativas": [
+      "Steven Spielberg",
+      "James Cameron",
+      "George Lucas",
+      "Ridley Scott"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Jurassic_Park_%28filme%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é o sobrenome do protagonista do anime Naruto?",
+    "alternativas": [
+      "Nara",
+      "Uchiha",
+      "Hatake",
+      "Uzumaki"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Naruto_Uzumaki",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual cantora lançou Fullgás em 1984?",
+    "alternativas": [
+      "Gal Costa",
+      "Marina Lima",
+      "Rita Lee",
+      "Sandra de Sá"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Fullg%C3%A1s_%28%C3%A1lbum%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual grupo lançou a música Tá Vendo Aquela Lua?",
+    "alternativas": [
+      "Grupo Revelação",
+      "Pixote",
+      "Sorriso Maroto",
+      "Exaltasamba"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/T%C3%A1_Vendo_Aquela_Lua",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube conquistou o Campeonato Brasileiro de 2024?",
+    "alternativas": [
+      "Fortaleza",
+      "Palmeiras",
+      "Botafogo",
+      "Flamengo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_S%C3%A9rie_A",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual cantora lançou o álbum Acústico MTV em 2001 com a música O Segundo Sol?",
+    "alternativas": [
+      "Marisa Monte",
+      "Cássia Eller",
+      "Ana Carolina",
+      "Pitty"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Ac%C3%BAstico_MTV_%28C%C3%A1ssia_Eller%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Em qual novela de 1997 Helena trocou os bebês na maternidade?",
+    "alternativas": [
+      "História de Amor",
+      "Por Amor",
+      "Mulheres Apaixonadas",
+      "Laços de Família"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Por_Amor",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual escritor brasileiro é autor de O Cortiço?",
+    "alternativas": [
+      "Machado de Assis",
+      "Aluísio Azevedo",
+      "Raul Pompeia",
+      "José de Alencar"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/O_Corti%C3%A7o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cidade suíça é a sede do governo federal?",
+    "alternativas": [
+      "Lausanne",
+      "Genebra",
+      "Berna",
+      "Zurique"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Berna",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 2003 tinha Ana Francisca como protagonista?",
+    "alternativas": [
+      "Cabocla",
+      "Chocolate com Pimenta",
+      "Sinhá Moça",
+      "Alma Gêmea"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Chocolate_com_Pimenta",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual cidade abriga a sede principal da Organização das Nações Unidas?",
+    "alternativas": [
+      "Nova York",
+      "Genebra",
+      "Bruxelas",
+      "Paris"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Sede_da_Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual estádio foi inaugurado em 2014 como a nova arena do Palmeiras?",
+    "alternativas": [
+      "Arena da Baixada",
+      "Allianz Parque",
+      "Arena Corinthians",
+      "Arena Fonte Nova"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Allianz_Parque",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual rio atravessa a cidade de Paris?",
+    "alternativas": [
+      "Sena",
+      "Reno",
+      "Tâmisa",
+      "Danúbio"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Rio_Sena",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual rapper lançou o álbum A Procura da Batida Perfeita?",
+    "alternativas": [
+      "Marcelo D2",
+      "Emicida",
+      "Mano Brown",
+      "Criolo"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/%C3%80_Procura_da_Batida_Perfeita",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual é a capital do estado de Tocantins?",
+    "alternativas": [
+      "Palmas",
+      "Porto Velho",
+      "Goiânia",
+      "Cuiabá"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Palmas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual vitamina pode ser produzida na pele com a exposição à luz solar?",
+    "alternativas": [
+      "Vitamina K",
+      "Vitamina D",
+      "Vitamina B12",
+      "Vitamina C"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Vitamina_D",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual jogo de luta tem os personagens Scorpion e Sub-Zero?",
+    "alternativas": [
+      "Soulcalibur",
+      "Tekken",
+      "Street Fighter",
+      "Mortal Kombat"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Mortal_Kombat",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual apresentador comandou o programa O Aprendiz na estreia brasileira?",
+    "alternativas": [
+      "Otávio Mesquita",
+      "Roberto Justus",
+      "Luciano Huck",
+      "João Doria"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/O_Aprendiz_%28Brasil%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual modalidade tem as posições armador, ala e pivô?",
+    "alternativas": [
+      "Beisebol",
+      "Vôlei",
+      "Rúgbi",
+      "Basquete"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Basquetebol",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual modalidade tem a prova chamada maratona aquática?",
+    "alternativas": [
+      "Canoagem",
+      "Polo aquático",
+      "Natação",
+      "Remo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Maratona_aqu%C3%A1tica",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual clube foi campeão brasileiro em 2016 sob o comando de Cuca?",
+    "alternativas": [
+      "Santos",
+      "Flamengo",
+      "Atlético Mineiro",
+      "Palmeiras"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_S%C3%A9rie_A",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual clube ganhou o Brasileiro de 2010 sob o comando de Muricy Ramalho?",
+    "alternativas": [
+      "Fluminense",
+      "Corinthians",
+      "Cruzeiro",
+      "Santos"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2010_-_S%C3%A9rie_A",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual escritor criou o personagem Jeca Tatu?",
+    "alternativas": [
+      "Monteiro Lobato",
+      "José Lins do Rego",
+      "Euclides da Cunha",
+      "Graciliano Ramos"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Jeca_Tatu",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual jogador brasileiro recebeu o apelido de Animal?",
+    "alternativas": [
+      "Viola",
+      "Bebeto",
+      "Edmundo",
+      "Romário"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Edmundo_%28futebolista%29",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Quem era o presidente brasileiro na criação da Petrobras em 1953?",
+    "alternativas": [
+      "Juscelino Kubitschek",
+      "João Goulart",
+      "Getúlio Vargas",
+      "Eurico Gaspar Dutra"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Petrobras",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cereal é a base do saquê?",
+    "alternativas": [
+      "Arroz",
+      "Milho",
+      "Cevada",
+      "Trigo"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Saqu%C3%AA",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube brasileiro ganhou a Libertadores de 2021?",
+    "alternativas": [
+      "Flamengo",
+      "Atlético Mineiro",
+      "Santos",
+      "Palmeiras"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_2021",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Em qual estado brasileiro fica a Serra da Capivara?",
+    "alternativas": [
+      "Pernambuco",
+      "Ceará",
+      "Piauí",
+      "Bahia"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Serra_da_Capivara",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual atleta brasileira ganhou ouro olímpico no judô em Paris 2024 na categoria acima de 78 kg?",
+    "alternativas": [
+      "Ketleyn Quadros",
+      "Mayra Aguiar",
+      "Rafaela Silva",
+      "Beatriz Souza"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Beatriz_Souza",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual apresentador comandou o programa Hora do Faro?",
+    "alternativas": [
+      "Marcos Mion",
+      "Celso Portiolli",
+      "Rodrigo Faro",
+      "Márcio Garcia"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Hora_do_Faro",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual mar banha o litoral de Alexandria, no Egito?",
+    "alternativas": [
+      "Cáspio",
+      "Vermelho",
+      "Negro",
+      "Mediterrâneo"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Alexandria",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual artista brasileiro ficou conhecido por esculturas barrocas em Congonhas?",
+    "alternativas": [
+      "Aleijadinho",
+      "Victor Brecheret",
+      "Di Cavalcanti",
+      "Candido Portinari"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Aleijadinho",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país abriga o monte Kilimanjaro?",
+    "alternativas": [
+      "Quênia",
+      "Etiópia",
+      "Uganda",
+      "Tanzânia"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Kilimanjaro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual líder militar francês foi derrotado em Waterloo?",
+    "alternativas": [
+      "Charles de Gaulle",
+      "Luís XIV",
+      "Carlos Magno",
+      "Napoleão Bonaparte"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Batalha_de_Waterloo",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cidade sediou os Jogos Olímpicos de 2004?",
+    "alternativas": [
+      "Sydney",
+      "Pequim",
+      "Atenas",
+      "Londres"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Jogos_Ol%C3%ADmpicos_de_Ver%C3%A3o_de_2004",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual filme brasileiro de 2002 tem Buscapé como narrador?",
+    "alternativas": [
+      "Tropa de Elite",
+      "Cidade de Deus",
+      "Carandiru",
+      "Central do Brasil"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Cidade_de_Deus_%28filme%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Quem escreveu O Auto da Compadecida?",
+    "alternativas": [
+      "Ariano Suassuna",
+      "Dias Gomes",
+      "Nelson Rodrigues",
+      "Jorge Amado"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Auto_da_Compadecida",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual planeta está mais próximo do Sol?",
+    "alternativas": [
+      "Terra",
+      "Mercúrio",
+      "Marte",
+      "Vênus"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Merc%C3%BArio_%28planeta%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual ator interpretou Jack Sparrow nos filmes Piratas do Caribe?",
+    "alternativas": [
+      "Brad Pitt",
+      "Orlando Bloom",
+      "Johnny Depp",
+      "Tom Cruise"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Jack_Sparrow",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é a sigla do sistema público de saúde brasileiro?",
+    "alternativas": [
+      "SISU",
+      "SUAS",
+      "SUS",
+      "SENAI"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Sistema_%C3%9Anico_de_Sa%C3%BAde",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantor foi vocalista do Barão Vermelho antes de seguir carreira solo em 1985?",
+    "alternativas": [
+      "Lobão",
+      "Nando Reis",
+      "Frejat",
+      "Cazuza"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Cazuza",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual cantor lançou o sucesso Acordando o Prédio, do projeto 1977?",
+    "alternativas": [
+      "Gusttavo Lima",
+      "Lucas Lucco",
+      "Michel Teló",
+      "Luan Santana"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/1977_%28%C3%A1lbum%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual cientista formulou as leis clássicas do movimento?",
+    "alternativas": [
+      "Louis Pasteur",
+      "Charles Darwin",
+      "Albert Einstein",
+      "Isaac Newton"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Leis_de_Newton",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual fenômeno explica a mudança de direção da luz ao passar do ar para a água?",
+    "alternativas": [
+      "Combustão",
+      "Refração",
+      "Reflexão",
+      "Magnetização"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Refra%C3%A7%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a idade mínima para votar facultativamente no Brasil?",
+    "alternativas": [
+      "16 anos",
+      "14 anos",
+      "18 anos",
+      "15 anos"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Voto_no_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a pontuação máxima de uma partida perfeita no boliche de dez pinos?",
+    "alternativas": [
+      "300",
+      "400",
+      "250",
+      "200"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Boliche",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual é a unidade de medida da resistência elétrica?",
+    "alternativas": [
+      "Watt",
+      "Joule",
+      "Ampere",
+      "Ohm"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ohm",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quantos graus somam os ângulos internos de um triângulo plano?",
+    "alternativas": [
+      "270",
+      "360",
+      "90",
+      "180"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Tri%C3%A2ngulo",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual palavra designa um conjunto de ilhas?",
+    "alternativas": [
+      "Delta",
+      "Istmo",
+      "Península",
+      "Arquipélago"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Arquip%C3%A9lago",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 1989 tinha a personagem Tieta interpretada por Betty Faria?",
+    "alternativas": [
+      "Tieta",
+      "Fera Ferida",
+      "Pedra sobre Pedra",
+      "Roque Santeiro"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Tieta_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual instituição emite a moeda brasileira?",
+    "alternativas": [
+      "Banco do Brasil",
+      "Tesouro Nacional",
+      "Receita Federal",
+      "Banco Central do Brasil"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Banco_Central_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual grupo gravou a música Whisky a Go Go?",
+    "alternativas": [
+      "Roupa Nova",
+      "Biquini Cavadão",
+      "Metrô",
+      "Blitz"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Whisky_a_Go_Go",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Quem foi o primeiro presidente civil do Brasil?",
+    "alternativas": [
+      "Rodrigues Alves",
+      "Campos Sales",
+      "Prudente de Morais",
+      "Floriano Peixoto"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Prudente_de_Morais",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o principal ingrediente do tahine?",
+    "alternativas": [
+      "Castanha-de-caju",
+      "Aveia",
+      "Gergelim",
+      "Amendoim"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Tahine",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país tem a cidade de Dubrovnik?",
+    "alternativas": [
+      "Itália",
+      "Croácia",
+      "Sérvia",
+      "Grécia"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Dubrovnik",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual empresa lançou o primeiro PlayStation?",
+    "alternativas": [
+      "Sony",
+      "Sega",
+      "Nintendo",
+      "Microsoft"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/PlayStation_%28console%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual filme de 1985 apresenta uma máquina do tempo feita com um DeLorean?",
+    "alternativas": [
+      "Tron",
+      "De Volta para o Futuro",
+      "O Exterminador do Futuro",
+      "Os Caça-Fantasmas"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Back_to_the_Future",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual clube conquistou a Copa do Brasil de 2011 com Ricardo Gomes como treinador?",
+    "alternativas": [
+      "Flamengo",
+      "Coritiba",
+      "Vasco da Gama",
+      "Botafogo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2011",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual parte da planta absorve a maior parte da água do solo?",
+    "alternativas": [
+      "Raiz",
+      "Folha",
+      "Flor",
+      "Fruto"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Raiz",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem foi a primeira mulher a viajar ao espaço?",
+    "alternativas": [
+      "Sally Ride",
+      "Svetlana Savitskaya",
+      "Valentina Tereshkova",
+      "Mae Jemison"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Valentina_Tereshkova",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual oceano banha a costa oeste da América do Sul?",
+    "alternativas": [
+      "Atlântico",
+      "Ártico",
+      "Pacífico",
+      "Índico"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Oceano_Pac%C3%ADfico",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a área de um quadrado de lado 7 metros?",
+    "alternativas": [
+      "14 m²",
+      "56 m²",
+      "49 m²",
+      "28 m²"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Quadrado",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o plural de cidadão?",
+    "alternativas": [
+      "Cidadães",
+      "Cidadãoses",
+      "Cidadãos",
+      "Cidadões"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Cidad%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube conquistou o Brasileiro de 1985?",
+    "alternativas": [
+      "Bahia",
+      "Bangu",
+      "Sport",
+      "Coritiba"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1985",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é o nome da camada da atmosfera onde ocorre a maior parte dos fenômenos meteorológicos?",
+    "alternativas": [
+      "Troposfera",
+      "Mesosfera",
+      "Termosfera",
+      "Estratosfera"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Troposfera",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a classe gramatical da palavra rapidamente?",
+    "alternativas": [
+      "Pronome",
+      "Substantivo",
+      "Adjetivo",
+      "Advérbio"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Adv%C3%A9rbio",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual bioma brasileiro predomina no sertão nordestino?",
+    "alternativas": [
+      "Cerrado",
+      "Caatinga",
+      "Pampa",
+      "Pantanal"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Caatinga",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual queijo é tradicionalmente usado na salada caprese?",
+    "alternativas": [
+      "Muçarela",
+      "Gorgonzola",
+      "Parmesão",
+      "Provolone"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Insalata_caprese",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube manda tradicionalmente seus jogos no estádio da Ressacada?",
+    "alternativas": [
+      "Figueirense",
+      "Avaí",
+      "Criciúma",
+      "Chapecoense"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_da_Ressacada",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual é o número de unidades federativas do Brasil, contando o Distrito Federal?",
+    "alternativas": [
+      "25",
+      "27",
+      "28",
+      "26"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Unidades_federativas_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual clube brasileiro Ronaldo Fenômeno encerrou a carreira em 2011?",
+    "alternativas": [
+      "Corinthians",
+      "Cruzeiro",
+      "São Paulo",
+      "Flamengo"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Ronaldo_Naz%C3%A1rio",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual país foi governado por Nelson Mandela após o apartheid?",
+    "alternativas": [
+      "Angola",
+      "Moçambique",
+      "África do Sul",
+      "Namíbia"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Nelson_Mandela",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual personagem do universo de Harry Potter dirige Hogwarts no início da saga?",
+    "alternativas": [
+      "Rúbeo Hagrid",
+      "Sirius Black",
+      "Alvo Dumbledore",
+      "Severo Snape"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Alvo_Dumbledore",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual gás é mais abundante na atmosfera terrestre?",
+    "alternativas": [
+      "Argônio",
+      "Oxigênio",
+      "Dióxido de carbono",
+      "Nitrogênio"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Atmosfera_terrestre",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual treinador comandou o Flamengo no Brasileiro e na Libertadores de 2019?",
+    "alternativas": [
+      "Renato Gaúcho",
+      "Abel Braga",
+      "Dorival Júnior",
+      "Jorge Jesus"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Jorge_Jesus",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual clube conquistou o Campeonato Brasileiro de 2001?",
+    "alternativas": [
+      "Corinthians",
+      "Athletico Paranaense",
+      "São Caetano",
+      "Vasco"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2001",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual série apresenta o personagem Walter White?",
+    "alternativas": [
+      "Breaking Bad",
+      "Ozark",
+      "Better Call Saul",
+      "Dexter"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Breaking_Bad",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual país tem a cidade de Istambul?",
+    "alternativas": [
+      "Turquia",
+      "Egito",
+      "Grécia",
+      "Bulgária"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Istambul",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o maior deserto quente do mundo?",
+    "alternativas": [
+      "Saara",
+      "Kalahari",
+      "Gobi",
+      "Atacama"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Deserto_do_Saara",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o resultado de 2 elevado à quinta potência?",
+    "alternativas": [
+      "64",
+      "32",
+      "10",
+      "16"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Potencia%C3%A7%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual grupo de pagode lançou a música Cilada?",
+    "alternativas": [
+      "Katinguelê",
+      "Raça Negra",
+      "Molejo",
+      "Exaltasamba"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Molejo",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual órgão produz a insulina no corpo humano?",
+    "alternativas": [
+      "Fígado",
+      "Pâncreas",
+      "Baço",
+      "Rim"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/P%C3%A2ncreas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual programa de auditório estreou em 2000 com Serginho Groisman na Globo?",
+    "alternativas": [
+      "Encontro",
+      "Altas Horas",
+      "Vídeo Show",
+      "Programa Livre"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Altas_Horas",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual planeta é conhecido por sua Grande Mancha Vermelha?",
+    "alternativas": [
+      "Urano",
+      "Júpiter",
+      "Marte",
+      "Saturno"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Grande_Mancha_Vermelha",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual estreito separa a Europa da África entre Espanha e Marrocos?",
+    "alternativas": [
+      "Bering",
+      "Bósforo",
+      "Ormuz",
+      "Gibraltar"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Estreito_de_Gibraltar",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual faraó ficou famoso pela descoberta de sua tumba em 1922?",
+    "alternativas": [
+      "Ramsés II",
+      "Quéops",
+      "Akhenaton",
+      "Tutancâmon"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Tutanc%C3%A2mon",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual novela de 2017 Juliana Paes interpretou Bibi Perigosa?",
+    "alternativas": [
+      "A Dona do Pedaço",
+      "A Força do Querer",
+      "Segundo Sol",
+      "O Outro Lado do Paraíso"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/A_For%C3%A7a_do_Querer",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual brasileiro conquistou ouro olímpico nos 50 metros livre em Pequim 2008?",
+    "alternativas": [
+      "Gustavo Borges",
+      "Thiago Pereira",
+      "César Cielo",
+      "Fernando Scherer"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/C%C3%A9sar_Cielo",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual apresentador comandou o Pânico na TV!?",
+    "alternativas": [
+      "Sabrina Sato",
+      "Carioca",
+      "Emílio Surita",
+      "Bola"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/P%C3%A2nico_na_TV%21",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual apresentador ficou conhecido pelo programa Qual É a Música? no SBT?",
+    "alternativas": [
+      "Silvio Santos",
+      "Gugu Liberato",
+      "Raul Gil",
+      "Ratinho"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Qual_%C3%89_a_M%C3%BAsica%3F",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual personagem é o panda protagonista de Kung Fu Panda?",
+    "alternativas": [
+      "Shifu",
+      "Tigresa",
+      "Tai Lung",
+      "Po"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Kung_Fu_Panda",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual tipo de vaso sanguíneo leva sangue para fora do coração?",
+    "alternativas": [
+      "Artéria",
+      "Vênula",
+      "Vaso linfático",
+      "Veia"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Art%C3%A9ria",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual artista criou a Turma da Mônica?",
+    "alternativas": [
+      "Ziraldo",
+      "Laerte",
+      "Mauricio de Sousa",
+      "Angeli"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Mauricio_de_Sousa",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Em qual novela de 2000 Adriana Esteves interpretou Catarina Batista?",
+    "alternativas": [
+      "O Cravo e a Rosa",
+      "Êta Mundo Bom!",
+      "Alma Gêmea",
+      "Chocolate com Pimenta"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/O_Cravo_e_a_Rosa",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual jogador foi conhecido como o Baixinho no futebol brasileiro?",
+    "alternativas": [
+      "Bebeto",
+      "Juninho Paulista",
+      "Romário",
+      "Muller"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Rom%C3%A1rio",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual atriz interpretou Ruth e Raquel na versão de Mulheres de Areia de 1993?",
+    "alternativas": [
+      "Adriana Esteves",
+      "Malu Mader",
+      "Regina Duarte",
+      "Glória Pires"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Mulheres_de_Areia_%281993%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual banda gravou a música Dias Melhores?",
+    "alternativas": [
+      "Skank",
+      "O Rappa",
+      "Charlie Brown Jr.",
+      "Jota Quest"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Dias_Melhores",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual novela de 2012 tinha Empreguetes como grupo musical fictício?",
+    "alternativas": [
+      "Sangue Bom",
+      "Cheias de Charme",
+      "Geração Brasil",
+      "Além do Horizonte"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Cheias_de_Charme",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual é o osso mais longo do corpo humano?",
+    "alternativas": [
+      "Fêmur",
+      "Rádio",
+      "Úmero",
+      "Tíbia"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/F%C3%AAmur",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual programa comandado por Ana Maria Braga antecedeu Mais Você na Record?",
+    "alternativas": [
+      "Hoje em Dia",
+      "Note e Anote",
+      "Mulheres",
+      "Programa da Tarde"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Note_e_Anote",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual país sediou os Jogos Olímpicos de Inverno de 2010?",
+    "alternativas": [
+      "Rússia",
+      "Suíça",
+      "Canadá",
+      "Noruega"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Jogos_Ol%C3%ADmpicos_de_Inverno_de_2010",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual piloto brasileiro foi vice-campeão mundial de Fórmula 1 em 2008?",
+    "alternativas": [
+      "Nelsinho Piquet",
+      "Rubens Barrichello",
+      "Felipe Massa",
+      "Bruno Senna"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Temporada_de_F%C3%B3rmula_1_de_2008",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual país tem a cidade de Porto?",
+    "alternativas": [
+      "Itália",
+      "Grécia",
+      "Portugal",
+      "Espanha"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Porto",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual personagem da Marvel usa o nome civil Peter Parker?",
+    "alternativas": [
+      "Capitão América",
+      "Homem-Aranha",
+      "Homem de Ferro",
+      "Demolidor"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Homem-Aranha",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual novela tinha a dupla de personagens Flora e Donatela?",
+    "alternativas": [
+      "Passione",
+      "Insensato Coração",
+      "Duas Caras",
+      "A Favorita"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/A_Favorita",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual apresentadora comandou o programa Eliana & Alegria na Record?",
+    "alternativas": [
+      "Xuxa",
+      "Angélica",
+      "Eliana",
+      "Mara Maravilha"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Eliana_%26_Alegria",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual é o nome de um polígono de oito lados?",
+    "alternativas": [
+      "Octógono",
+      "Heptágono",
+      "Pentágono",
+      "Decágono"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Oct%C3%B3gono",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país tem a cidade de Marrakech?",
+    "alternativas": [
+      "Egito",
+      "Tunísia",
+      "Marrocos",
+      "Argélia"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Marraquexe",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual planeta tem o dia sideral mais longo do Sistema Solar?",
+    "alternativas": [
+      "Marte",
+      "Vênus",
+      "Netuno",
+      "Mercúrio"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/V%C3%AAnus_%28planeta%29",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantor ficou conhecido pela música Burguesinha, do álbum América Brasil?",
+    "alternativas": [
+      "Marcelo D2",
+      "Jorge Ben Jor",
+      "Seu Jorge",
+      "Djavan"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Brasil%2C_o_Disco",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual é o nome do movimento artístico associado a Salvador Dalí?",
+    "alternativas": [
+      "Realismo",
+      "Surrealismo",
+      "Impressionismo",
+      "Barroco"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Surrealismo",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual treinador comandou a seleção masculina de vôlei do Brasil no ouro olímpico de Atenas 2004?",
+    "alternativas": [
+      "José Roberto Guimarães",
+      "Renan Dal Zotto",
+      "Bernardinho",
+      "Bebeto de Freitas"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Bernardo_Rezende",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual jogo tem blocos e criaturas chamadas Creepers?",
+    "alternativas": [
+      "Roblox",
+      "Fortnite",
+      "Terraria",
+      "Minecraft"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Minecraft",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é o nome da cidade fictícia de Batman?",
+    "alternativas": [
+      "Metrópolis",
+      "Central City",
+      "Star City",
+      "Gotham City"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Gotham_City",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual país foi reunificado em 1990 após décadas de divisão?",
+    "alternativas": [
+      "Coreia",
+      "Áustria",
+      "Alemanha",
+      "Vietnã"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Reunifica%C3%A7%C3%A3o_alem%C3%A3",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual cidade ocorreu a Semana de Arte Moderna de 1922?",
+    "alternativas": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Recife",
+      "Belo Horizonte"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Semana_de_Arte_Moderna",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantora gravou Boa Sorte / Good Luck com Ben Harper?",
+    "alternativas": [
+      "Roberta Sá",
+      "Vanessa da Mata",
+      "Maria Rita",
+      "Marisa Monte"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Boa_Sorte_%2F_Good_Luck",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual modalidade usa os aparelhos arco, bola, maças e fita?",
+    "alternativas": [
+      "Saltos ornamentais",
+      "Nado artístico",
+      "Ginástica artística",
+      "Ginástica rítmica"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Gin%C3%A1stica_r%C3%ADtmica",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual dupla sertaneja lançou o sucesso Propaganda em 2018?",
+    "alternativas": [
+      "Maiara & Maraisa",
+      "Henrique & Juliano",
+      "Jorge & Mateus",
+      "Matheus & Kauan"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Jorge_%26_Mateus",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Quem proclamou a República no Brasil em 1889?",
+    "alternativas": [
+      "Floriano Peixoto",
+      "Deodoro da Fonseca",
+      "Prudente de Morais",
+      "Getúlio Vargas"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país abriga a cidade de Cusco?",
+    "alternativas": [
+      "Chile",
+      "Equador",
+      "Bolívia",
+      "Peru"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Cusco",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país sedia a tradicional corrida de 24 Horas de Le Mans?",
+    "alternativas": [
+      "Bélgica",
+      "Itália",
+      "França",
+      "Alemanha"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/24_Horas_de_Le_Mans",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual série tem o café Central Perk como cenário frequente?",
+    "alternativas": [
+      "The Office",
+      "How I Met Your Mother",
+      "Seinfeld",
+      "Friends"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Friends",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual documento brasileiro reúne os direitos e deveres fundamentais do Estado?",
+    "alternativas": [
+      "Código Civil",
+      "Código Penal",
+      "Constituição Federal",
+      "Código Eleitoral"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cadeia montanhosa passa pelo Chile e pelo Peru?",
+    "alternativas": [
+      "Andes",
+      "Alpes",
+      "Himalaia",
+      "Pireneus"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Cordilheira_dos_Andes",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual grupo lançou a música Pescador de Ilusões?",
+    "alternativas": [
+      "Planta e Raiz",
+      "Natiruts",
+      "O Rappa",
+      "Cidade Negra"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Pescador_de_Ilus%C3%B5es",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual clube foi campeão da Copa do Brasil de 2005?",
+    "alternativas": [
+      "Paulista",
+      "Santo André",
+      "Figueirense",
+      "Fluminense"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2005",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual elemento químico tem o símbolo Fe?",
+    "alternativas": [
+      "Frâncio",
+      "Ferro",
+      "Fósforo",
+      "Flúor"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Ferro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual tratado de 1494 dividiu terras a descobrir entre Portugal e Espanha?",
+    "alternativas": [
+      "Tordesilhas",
+      "Versalhes",
+      "Madri",
+      "Utrecht"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Tratado_de_Tordesilhas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual filme de animação tem o personagem Miguel e a celebração do Dia dos Mortos?",
+    "alternativas": [
+      "Luca",
+      "Encanto",
+      "Viva – A Vida é uma Festa",
+      "Soul"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Coco_%28filme%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual escala é usada para medir a acidez de uma solução?",
+    "alternativas": [
+      "Mohs",
+      "Kelvin",
+      "pH",
+      "Beaufort"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/PH",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a média aritmética de 10, 20 e 30?",
+    "alternativas": [
+      "25",
+      "15",
+      "30",
+      "20"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/M%C3%A9dia_aritm%C3%A9tica",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em que século ocorreu a Revolução Francesa?",
+    "alternativas": [
+      "XVII",
+      "XIX",
+      "XVIII",
+      "XX"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país sul-americano tem Assunção como capital?",
+    "alternativas": [
+      "Paraguai",
+      "Colômbia",
+      "Equador",
+      "Bolívia"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Assun%C3%A7%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país é associado à origem do prato paella?",
+    "alternativas": [
+      "México",
+      "Itália",
+      "Portugal",
+      "Espanha"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Paella",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantora ficou conhecida pelo sucesso Ex Mai Love, tema da novela Cheias de Charme?",
+    "alternativas": [
+      "Gaby Amarantos",
+      "Claudia Leitte",
+      "Joelma",
+      "Daniela Mercury"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Ex_Mai_Love",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual cantora lançou a música Pesadão com Marcelo Falcão?",
+    "alternativas": [
+      "Gloria Groove",
+      "IZA",
+      "Ludmilla",
+      "Anitta"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Pesad%C3%A3o",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual escritor criou o personagem Policarpo Quaresma?",
+    "alternativas": [
+      "Olavo Bilac",
+      "Lima Barreto",
+      "José de Alencar",
+      "Machado de Assis"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Triste_Fim_de_Policarpo_Quaresma",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual atriz interpretou as gêmeas Paula e Taís em Paraíso Tropical?",
+    "alternativas": [
+      "Cláudia Abreu",
+      "Alessandra Negrini",
+      "Juliana Paes",
+      "Camila Pitanga"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Para%C3%ADso_Tropical",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual herói da DC tem o nome civil de Barry Allen?",
+    "alternativas": [
+      "Batman",
+      "Flash",
+      "Lanterna Verde",
+      "Aquaman"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Barry_Allen",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é a capital do Vietnã?",
+    "alternativas": [
+      "Hanói",
+      "Bangcoc",
+      "Seul",
+      "Manila"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Han%C3%B3i",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual aparelho mede a pressão atmosférica?",
+    "alternativas": [
+      "Termômetro",
+      "Higrômetro",
+      "Anemômetro",
+      "Barômetro"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%B4metro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem escreveu o romance A Hora da Estrela?",
+    "alternativas": [
+      "Rachel de Queiroz",
+      "Cecília Meireles",
+      "Lygia Fagundes Telles",
+      "Clarice Lispector"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/A_Hora_da_Estrela",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual instituição brasileira foi fundada em 1808 para atuar no sistema bancário?",
+    "alternativas": [
+      "Banco do Brasil",
+      "BNDES",
+      "Banco Central",
+      "Caixa Econômica Federal"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Banco_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país é associado ao prato tradicional ceviche?",
+    "alternativas": [
+      "Paraguai",
+      "Peru",
+      "Uruguai",
+      "Argentina"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Ceviche",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual era a capital do Brasil imediatamente antes de Brasília?",
+    "alternativas": [
+      "Recife",
+      "São Paulo",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube venceu a Copa do Brasil de 1991?",
+    "alternativas": [
+      "Fluminense",
+      "Grêmio",
+      "Criciúma",
+      "Corinthians"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_1991",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual novela de 2005 tinha a personagem Sol, que sonhava em ir aos Estados Unidos?",
+    "alternativas": [
+      "Duas Caras",
+      "América",
+      "Belíssima",
+      "Páginas da Vida"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Am%C3%A9rica_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual obra de Dante Alighieri é dividida em Inferno, Purgatório e Paraíso?",
+    "alternativas": [
+      "Ilíada",
+      "Decamerão",
+      "A Divina Comédia",
+      "Eneida"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Divina_Com%C3%A9dia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual império tinha Constantinopla como capital antes da conquista otomana de 1453?",
+    "alternativas": [
+      "Mongol",
+      "Bizantino",
+      "Carolíngio",
+      "Persa"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Bizantino",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a capital da Islândia?",
+    "alternativas": [
+      "Reykjavík",
+      "Estocolmo",
+      "Helsinque",
+      "Oslo"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual tipo de rocha se forma a partir do resfriamento do magma?",
+    "alternativas": [
+      "Calcária sedimentar",
+      "Metamórfica",
+      "Ígnea",
+      "Sedimentar"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Rocha_%C3%ADgnea",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual filme da Pixar apresenta o robô coletor de lixo que encontra EVA?",
+    "alternativas": [
+      "WALL-E",
+      "Vida de Inseto",
+      "Robôs",
+      "Operação Big Hero"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/WALL-E",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual programa do SBT é conhecido pelo quadro Comprar é Bom, Levar é Melhor?",
+    "alternativas": [
+      "Programa Silvio Santos",
+      "The Noite",
+      "Programa do Ratinho",
+      "Domingo Legal"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Domingo_Legal",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual tipo de célula sanguínea transporta principalmente oxigênio?",
+    "alternativas": [
+      "Plaqueta",
+      "Hemácia",
+      "Neutrófilo",
+      "Linfócito"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Hem%C3%A1cia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual órgão é responsável pela produção da bile?",
+    "alternativas": [
+      "Estômago",
+      "Vesícula biliar",
+      "Pâncreas",
+      "Fígado"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Bile",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantora lançou o hit Baba em 2001?",
+    "alternativas": [
+      "Kelly Key",
+      "Wanessa",
+      "Perlla",
+      "Sandy"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Baba_%28can%C3%A7%C3%A3o%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual algarismo romano representa 50?",
+    "alternativas": [
+      "L",
+      "D",
+      "C",
+      "X"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Numera%C3%A7%C3%A3o_romana",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual palavra é sinônimo de efêmero?",
+    "alternativas": [
+      "Robusto",
+      "Antigo",
+      "Passageiro",
+      "Eterno"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Ef%C3%AAmero",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 2016 tinha Santo dos Anjos e Tereza como casal central?",
+    "alternativas": [
+      "Êta Mundo Bom!",
+      "Sol Nascente",
+      "A Lei do Amor",
+      "Velho Chico"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Velho_Chico_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual banda ficou conhecida pelo álbum Revoluções por Minuto?",
+    "alternativas": [
+      "RPM",
+      "Titãs",
+      "Engenheiros do Hawaii",
+      "Nenhum de Nós"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%B5es_por_Minuto",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual modalidade esportiva utiliza o termo ippon?",
+    "alternativas": [
+      "Esgrima",
+      "Tênis",
+      "Handebol",
+      "Judô"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ippon",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual é o valor decimal da fração 3/4?",
+    "alternativas": [
+      "0,80",
+      "0,34",
+      "0,25",
+      "0,75"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Fra%C3%A7%C3%A3o",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube revelou Ronaldinho Gaúcho no futebol profissional?",
+    "alternativas": [
+      "Internacional",
+      "Atlético Mineiro",
+      "Flamengo",
+      "Grêmio"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ronaldinho_Ga%C3%BAcho",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual revolta ocorreu no Rio de Janeiro em 1904 contra medidas sanitárias obrigatórias?",
+    "alternativas": [
+      "Revolta dos Malês",
+      "Revolta da Vacina",
+      "Cabanagem",
+      "Revolta da Chibata"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Revolta_da_Vacina",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a unidade básica de informação digital que vale zero ou um?",
+    "alternativas": [
+      "Bit",
+      "Hertz",
+      "Pixel",
+      "Byte"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Bit",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é o próximo número da sequência 3, 6, 12, 24?",
+    "alternativas": [
+      "36",
+      "54",
+      "48",
+      "42"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Progress%C3%A3o_geom%C3%A9trica",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual país é conhecido pela região da Toscana?",
+    "alternativas": [
+      "Itália",
+      "Espanha",
+      "França",
+      "Suíça"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Toscana",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube venceu a Copa do Brasil de 2014 em uma final contra seu rival mineiro?",
+    "alternativas": [
+      "Cruzeiro",
+      "Boa Esporte",
+      "América Mineiro",
+      "Atlético Mineiro"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2014",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual princesa assinou a Lei Áurea?",
+    "alternativas": [
+      "Maria da Glória",
+      "Isabel",
+      "Leopoldina",
+      "Carlota Joaquina"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Lei_%C3%81urea",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual civilização construiu Machu Picchu?",
+    "alternativas": [
+      "Maia",
+      "Inca",
+      "Asteca",
+      "Romana"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Machu_Picchu",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual banda ficou conhecida com a música O Papa é Pop?",
+    "alternativas": [
+      "Legião Urbana",
+      "Engenheiros do Hawaii",
+      "Capital Inicial",
+      "Ira!"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/O_Papa_%C3%A9_Pop",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual grupo de rap lançou o álbum Sobrevivendo no Inferno?",
+    "alternativas": [
+      "Planet Hemp",
+      "Racionais MC's",
+      "ConeCrewDiretoria",
+      "Facção Central"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Sobrevivendo_no_Inferno",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual filme de 1997 tem a personagem Rose DeWitt Bukater?",
+    "alternativas": [
+      "Moulin Rouge!",
+      "Pearl Harbor",
+      "O Paciente Inglês",
+      "Titanic"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Titanic_%281997%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Quanto é 15% de 200?",
+    "alternativas": [
+      "20",
+      "15",
+      "30",
+      "40"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Porcentagem",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual artista pintou A Noite Estrelada de 1889?",
+    "alternativas": [
+      "Vincent van Gogh",
+      "Claude Monet",
+      "Paul Cézanne",
+      "Henri Matisse"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/A_Noite_Estrelada",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual personagem de fantoche acompanhou Ana Maria Braga durante décadas?",
+    "alternativas": [
+      "Garibaldo",
+      "Louro José",
+      "Toppo Gigio",
+      "Fofão"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Louro_Jos%C3%A9",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual povo antigo desenvolveu a escrita cuneiforme?",
+    "alternativas": [
+      "Gregos",
+      "Egípcios",
+      "Sumérios",
+      "Fenícios"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Escrita_cuneiforme",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual parte do ouvido interno está ligada à audição e tem formato espiral?",
+    "alternativas": [
+      "Martelo",
+      "Bigorna",
+      "Tímpano",
+      "Cóclea"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/C%C3%B3clea",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube conquistou sua primeira Copa do Brasil em 2023?",
+    "alternativas": [
+      "Corinthians",
+      "São Paulo",
+      "Grêmio",
+      "Flamengo"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_2023",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual judoca brasileira conquistou ouro olímpico no Rio em 2016?",
+    "alternativas": [
+      "Rafaela Silva",
+      "Mayra Aguiar",
+      "Sarah Menezes",
+      "Beatriz Souza"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Rafaela_Silva",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Quem escreveu Capitães da Areia?",
+    "alternativas": [
+      "Jorge Amado",
+      "Ariano Suassuna",
+      "José de Alencar",
+      "Graciliano Ramos"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Capit%C3%A3es_da_Areia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a capital do Canadá?",
+    "alternativas": [
+      "Vancouver",
+      "Montreal",
+      "Toronto",
+      "Ottawa"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Ottawa",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantor ficou conhecido como vocalista do Grupo Revelação antes da carreira solo?",
+    "alternativas": [
+      "Xande de Pilares",
+      "Péricles",
+      "Belo",
+      "Thiaguinho"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Xande_de_Pilares",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual poder da República elabora as leis federais?",
+    "alternativas": [
+      "Judiciário",
+      "Legislativo",
+      "Executivo",
+      "Ministério Público"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Poder_Legislativo_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual franquia de jogos tem a personagem Lara Croft?",
+    "alternativas": [
+      "Tomb Raider",
+      "Resident Evil",
+      "Uncharted",
+      "Silent Hill"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Tomb_Raider",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual dupla brasileira ganhou ouro no vôlei de praia feminino em Paris 2024?",
+    "alternativas": [
+      "Ana Patrícia e Duda",
+      "Ágatha e Bárbara",
+      "Larissa e Juliana",
+      "Sandra e Jacqueline"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Voleibol_de_praia_nos_Jogos_Ol%C3%ADmpicos_de_Ver%C3%A3o_de_2024_-_Feminino",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual palavra é antônimo de escasso?",
+    "alternativas": [
+      "Raro",
+      "Limitado",
+      "Abundante",
+      "Insuficiente"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Ant%C3%B4nimo",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a distância oficial de uma maratona?",
+    "alternativas": [
+      "40 km",
+      "41,5 km",
+      "42,195 km",
+      "45 km"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Maratona",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual dupla gravou o sucesso Estou Apaixonado na década de 1990?",
+    "alternativas": [
+      "Gian & Giovani",
+      "Rio Negro & Solimões",
+      "João Paulo & Daniel",
+      "Bruno & Marrone"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Paulo_%26_Daniel",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual doença é causada pela deficiência grave de vitamina C?",
+    "alternativas": [
+      "Raquitismo",
+      "Pelagra",
+      "Beribéri",
+      "Escorbuto"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Escorbuto",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual termo indica o estudo da origem das palavras?",
+    "alternativas": [
+      "Sintaxe",
+      "Etimologia",
+      "Semântica",
+      "Fonética"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Etimologia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantor lançou o álbum Nó na Orelha em 2011?",
+    "alternativas": [
+      "Projota",
+      "Rashid",
+      "Emicida",
+      "Criolo"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/N%C3%B3_na_Orelha",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual torneio de tênis é disputado tradicionalmente em quadras de grama?",
+    "alternativas": [
+      "Wimbledon",
+      "Roland Garros",
+      "Australian Open",
+      "US Open"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Torneio_de_Wimbledon",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Quem escreveu o romance Vidas Secas?",
+    "alternativas": [
+      "Érico Veríssimo",
+      "Graciliano Ramos",
+      "Rachel de Queiroz",
+      "Jorge Amado"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Vidas_Secas",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem escreveu Dom Casmurro?",
+    "alternativas": [
+      "José de Alencar",
+      "Machado de Assis",
+      "Aluísio Azevedo",
+      "Lima Barreto"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Dom_Casmurro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem escreveu a peça Romeu e Julieta?",
+    "alternativas": [
+      "Molière",
+      "William Shakespeare",
+      "Victor Hugo",
+      "Oscar Wilde"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Romeu_e_Julieta",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cientista ficou conhecido pela teoria da seleção natural, proposta também por Alfred Wallace?",
+    "alternativas": [
+      "Galileu Galilei",
+      "Nikola Tesla",
+      "Gregor Mendel",
+      "Charles Darwin"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual estrutura celular contém a maior parte do DNA em uma célula humana nucleada?",
+    "alternativas": [
+      "Complexo de Golgi",
+      "Núcleo",
+      "Membrana plasmática",
+      "Ribossomo"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/N%C3%BAcleo_celular",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantor compôs e lançou originalmente Primeiros Erros em 1985?",
+    "alternativas": [
+      "Nando Reis",
+      "Dinho Ouro Preto",
+      "Kiko Zambianchi",
+      "Paulo Ricardo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Primeiros_Erros_%28Chove%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual esporte é disputado com florete, espada ou sabre?",
+    "alternativas": [
+      "Caratê",
+      "Esgrima",
+      "Judô",
+      "Taekwondo"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Esgrima",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual país europeu teve a Revolução dos Cravos em 1974?",
+    "alternativas": [
+      "Portugal",
+      "Espanha",
+      "Itália",
+      "França"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_dos_Cravos",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quem liderou a independência da Índia por meio de resistência não violenta?",
+    "alternativas": [
+      "Nelson Mandela",
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Dalai Lama"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Mahatma_Gandhi",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual figura de linguagem aparece em estou morrendo de fome, quando há exagero intencional?",
+    "alternativas": [
+      "Aliteração",
+      "Metonímia",
+      "Hipérbole",
+      "Eufemismo"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Hip%C3%A9rbole",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual programa de auditório tinha o quadro Lata Velha?",
+    "alternativas": [
+      "Caldeirão do Huck",
+      "Domingão do Faustão",
+      "Programa do Ratinho",
+      "Domingo Legal"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Caldeir%C3%A3o_do_Huck",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual time brasileiro venceu a Libertadores de 1998?",
+    "alternativas": [
+      "Cruzeiro",
+      "Grêmio",
+      "Palmeiras",
+      "Vasco da Gama"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_1998",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual escritor é autor de A Metamorfose?",
+    "alternativas": [
+      "Franz Kafka",
+      "George Orwell",
+      "Hermann Hesse",
+      "Fiódor Dostoiévski"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/A_Metamorfose",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual personagem de Os Cavaleiros do Zodíaco usa a armadura de Pégaso?",
+    "alternativas": [
+      "Shiryu",
+      "Hyoga",
+      "Ikki",
+      "Seiya"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Seiya_de_P%C3%A9gaso",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual filme de 1999 tem Neo como protagonista?",
+    "alternativas": [
+      "Blade",
+      "O Sexto Sentido",
+      "Clube da Luta",
+      "Matrix"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Matrix",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Quantos mililitros há em 1,5 litro?",
+    "alternativas": [
+      "150",
+      "1500",
+      "15000",
+      "1050"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Litro",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual escritor criou Sherlock Holmes?",
+    "alternativas": [
+      "Arthur Conan Doyle",
+      "Edgar Allan Poe",
+      "Agatha Christie",
+      "Bram Stoker"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Sherlock_Holmes",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 1998 tinha o shopping como cenário central de uma explosão?",
+    "alternativas": [
+      "Suave Veneno",
+      "A Próxima Vítima",
+      "Pecado Capital",
+      "Torre de Babel"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Torre_de_Babel_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual grupo de animais inclui sapos e salamandras?",
+    "alternativas": [
+      "Aracnídeos",
+      "Répteis",
+      "Anfíbios",
+      "Moluscos"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Anf%C3%ADbios",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Quantos pontos vale um lance livre convertido no basquete?",
+    "alternativas": [
+      "Um",
+      "Dois",
+      "Quatro",
+      "Três"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Lance_livre",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual banda lançou a música A Estrada em 1998?",
+    "alternativas": [
+      "Skank",
+      "Cidade Negra",
+      "Natiruts",
+      "O Rappa"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Cidade_Negra",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual é o principal gás liberado na fotossíntese?",
+    "alternativas": [
+      "Nitrogênio",
+      "Oxigênio",
+      "Metano",
+      "Hidrogênio"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual cantora lançou a música Velha Infância em 2002 como integrante dos Tribalistas?",
+    "alternativas": [
+      "Ana Carolina",
+      "Maria Gadú",
+      "Zélia Duncan",
+      "Marisa Monte"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Tribalistas_%28%C3%A1lbum_de_2002%29",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Qual unidade mede a frequência?",
+    "alternativas": [
+      "Watt",
+      "Volt",
+      "Hertz",
+      "Pascal"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Hertz",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual clube conquistou a Libertadores de 2011?",
+    "alternativas": [
+      "Vasco",
+      "São Paulo",
+      "Internacional",
+      "Santos"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica_de_2011",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Se um produto de 80 reais recebe desconto de 25%, qual é o preço final?",
+    "alternativas": [
+      "55 reais",
+      "65 reais",
+      "60 reais",
+      "70 reais"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Porcentagem",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual piloto brasileiro venceu o GP da Alemanha de 2000, sua primeira vitória na Fórmula 1?",
+    "alternativas": [
+      "Rubens Barrichello",
+      "Ricardo Zonta",
+      "Felipe Massa",
+      "Nelson Piquet Jr."
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Grande_Pr%C3%AAmio_da_Alemanha_de_2000",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual clube revelou o atacante Adriano Imperador para o futebol profissional?",
+    "alternativas": [
+      "Vasco",
+      "Flamengo",
+      "Fluminense",
+      "Botafogo"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Adriano_Leite_Ribeiro",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual sinal gráfico diferencia avô de avó?",
+    "alternativas": [
+      "Hífen e apóstrofo",
+      "Til e cedilha",
+      "Acento circunflexo e agudo",
+      "Crase e trema"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Acento_gr%C3%A1fico",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual treinador comandou o São Paulo nos títulos da Libertadores de 1992 e 1993?",
+    "alternativas": [
+      "Carlos Alberto Parreira",
+      "Telê Santana",
+      "Vanderlei Luxemburgo",
+      "Muricy Ramalho"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Tel%C3%AA_Santana",
+    "tema": "Futebol"
+  },
+  {
+    "pergunta": "Qual personagem dos jogos Street Fighter usa o golpe Hadouken?",
+    "alternativas": [
+      "Guile",
+      "Ryu",
+      "Blanka",
+      "Zangief"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Ryu_%28Street_Fighter%29",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual banda de Santos lançou Proibida pra Mim (Grazon)?",
+    "alternativas": [
+      "NX Zero",
+      "Detonautas",
+      "CPM 22",
+      "Charlie Brown Jr."
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Charlie_Brown_Jr.",
+    "tema": "Música"
+  },
+  {
+    "pergunta": "Em qual novela de 2011 Lília Cabral interpretou Griselda, a Pereirão?",
+    "alternativas": [
+      "Amor à Vida",
+      "Império",
+      "Fina Estampa",
+      "Salve Jorge"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Fina_Estampa",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual brasileiro é conhecido pelo apelido de Popó no boxe?",
+    "alternativas": [
+      "Robson Conceição",
+      "Esquiva Falcão",
+      "Acelino Freitas",
+      "Miguel de Oliveira"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Acelino_Freitas",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual movimento brasileiro de 1789 teve Tiradentes como participante?",
+    "alternativas": [
+      "Conjuração Baiana",
+      "Inconfidência Mineira",
+      "Revolução Farroupilha",
+      "Revolta da Vacina"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Inconfid%C3%AAncia_Mineira",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual navegante português chegou à Índia por mar em 1498?",
+    "alternativas": [
+      "Pedro Álvares Cabral",
+      "Bartolomeu Dias",
+      "Vasco da Gama",
+      "Fernão de Magalhães"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Vasco_da_Gama",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual tipo de divisão celular reduz à metade o número de cromossomos?",
+    "alternativas": [
+      "Meiose",
+      "Osmose",
+      "Mitose",
+      "Fagocitose"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Meiose",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual elemento químico tem o símbolo Na?",
+    "alternativas": [
+      "Níquel",
+      "Neônio",
+      "Sódio",
+      "Nitrogênio"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/S%C3%B3dio",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual apresentadora comandou o programa Estrelas, que estreou na Globo em 2006?",
+    "alternativas": [
+      "Sabrina Sato",
+      "Angélica",
+      "Ana Maria Braga",
+      "Fátima Bernardes"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Estrelas_%28programa_de_televis%C3%A3o%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Em qual estado fica a Chapada Diamantina?",
+    "alternativas": [
+      "Goiás",
+      "Bahia",
+      "Minas Gerais",
+      "Mato Grosso"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Chapada_Diamantina",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual treinador comandou a seleção feminina de vôlei brasileira nos ouros olímpicos de 2008 e 2012?",
+    "alternativas": [
+      "José Roberto Guimarães",
+      "Ricardo Navajas",
+      "Renan Dal Zotto",
+      "Bernardinho"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Roberto_Guimar%C3%A3es",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual filme de 1994 tem a personagem Jenny Curran e um protagonista que se torna corredor de longas distâncias?",
+    "alternativas": [
+      "À Espera de um Milagre",
+      "Náufrago",
+      "Forrest Gump",
+      "O Resgate do Soldado Ryan"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Forrest_Gump",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual atriz interpretou Maria Clara Diniz em Celebridade?",
+    "alternativas": [
+      "Glória Pires",
+      "Malu Mader",
+      "Giovanna Antonelli",
+      "Cláudia Abreu"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Celebridade",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual é a capital da Austrália?",
+    "alternativas": [
+      "Perth",
+      "Camberra",
+      "Sydney",
+      "Melbourne"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Camberra",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual é a duração do mandato de um senador brasileiro?",
+    "alternativas": [
+      "Dez anos",
+      "Quatro anos",
+      "Oito anos",
+      "Seis anos"
+    ],
+    "respostaCorreta": 2,
+    "fonte": "https://pt.wikipedia.org/wiki/Senado_Federal_do_Brasil",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual brasileiro conquistou ouro na canoagem velocidade nos Jogos de Tóquio 2020?",
+    "alternativas": [
+      "Isaquias Queiroz",
+      "Erlon Silva",
+      "Fernando Fernandes",
+      "Sebastian Cuattrin"
+    ],
+    "respostaCorreta": 0,
+    "fonte": "https://pt.wikipedia.org/wiki/Isaquias_Queiroz",
+    "tema": "Esportes"
+  },
+  {
+    "pergunta": "Qual moeda antecedeu imediatamente o real em 1994?",
+    "alternativas": [
+      "Cruzado novo",
+      "Cruzeiro real",
+      "Cruzado",
+      "Cruzeiro de 1990"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Cruzeiro_real",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual série de fantasia tem as famílias Stark e Lannister?",
+    "alternativas": [
+      "The Rings of Power",
+      "Game of Thrones",
+      "The Witcher",
+      "Vikings"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Game_of_Thrones",
+    "tema": "Cultura pop"
+  },
+  {
+    "pergunta": "Qual é o maior órgão do corpo humano?",
+    "alternativas": [
+      "Fígado",
+      "Intestino grosso",
+      "Pulmão",
+      "Pele"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Pele",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Em qual país fica a região da Transilvânia?",
+    "alternativas": [
+      "Hungria",
+      "Romênia",
+      "Polônia",
+      "Bulgária"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/Transilv%C3%A2nia",
+    "tema": "Conhecimentos gerais"
+  },
+  {
+    "pergunta": "Qual novela de 2014 tinha José Alfredo como o Comendador?",
+    "alternativas": [
+      "Babilônia",
+      "A Regra do Jogo",
+      "Velho Chico",
+      "Império"
+    ],
+    "respostaCorreta": 3,
+    "fonte": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_%28telenovela%29",
+    "tema": "TV"
+  },
+  {
+    "pergunta": "Qual é o principal componente do gás natural?",
+    "alternativas": [
+      "Hélio",
+      "Metano",
+      "Propano",
+      "Butano"
+    ],
+    "respostaCorreta": 1,
+    "fonte": "https://pt.wikipedia.org/wiki/G%C3%A1s_natural",
+    "tema": "Conhecimentos gerais"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "História",
+      "question": "Quem descobriu o Brasil?",
+      "alternatives": ["Pedro Álvares Cabral", "Cristóvão Colombo", "Vasco da Gama", "Américo Vespúcio"],
+      "correct": 0
+    },
+    {
+      "id": 2,
+      "category": "Geografia",
+      "question": "Qual \u00e9 a capital do Brasil?",
+      "alternatives": ["Bras\u00edlia", "S\u00e3o Paulo", "Rio de Janeiro", "Salvador"],
+      "correct": 0
+    }
+  ]
+}
